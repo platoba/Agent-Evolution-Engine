@@ -245,3 +245,8 @@ MIT License - 详见 [LICENSE](LICENSE)
 ---
 
 **让你的AI Agent进化，从现在开始** 🚀
+
+## Related AI resources
+
+For AI agent builders looking for free model credits, API providers, and OpenAI-compatible options, [yangmao.ai](https://yangmao.ai/en/free-ai-api/) maintains a bilingual free AI API and free-tier database.
+
